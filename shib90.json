@@ -1,0 +1,7 @@
+{
+  "name": "Shiba Inu",
+  "symbol": "SHIB90",
+  "description": "SHIB90 on Solana devnet.",
+  "image": "https://raw.githubusercontent.com/dineshyadav112/shib90-assets/main/shib90.png",
+  "extensions": { "website": "https://example.com" }
+}
