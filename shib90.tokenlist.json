@@ -1,0 +1,16 @@
+{
+  "name": "SHIB90 List",
+  "logoURI": "https://raw.githubusercontent.com/dineshyadav112/shib90-assets/c307f8d5b12907397ecb8abe2628be041c0b5b35/shib90.png",
+  "timestamp": "2025-08-11T00:00:00+00:00",
+  "tokens": [
+    {
+      "chainId": 80002,
+      "address": "0xb0b5D4a1B0DB640C9e6244DA4BC0f7A0e0F553fE",
+      "name": "Shiba Inu",
+      "symbol": "SHIB90",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/dineshyadav112/shib90-assets/c307f8d5b12907397ecb8abe2628be041c0b5b35/shib90.png"
+    }
+  ],
+  "version": { "major": 1, "minor": 0, "patch": 0 }
+}
